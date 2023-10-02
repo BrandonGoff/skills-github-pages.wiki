@@ -17,7 +17,7 @@ If you have already visited my other walkthroughs of the _Intro to GitHub_ and _
 
 Before continuing, please visit the original GitHub Pages Skills repo by clicking on the "Github skills course" link in the recap above. 
 
-### NOTE: Do NOT create a new template using 
+###NOTE: Do NOT create a new repository from the template. 
 
 
 
