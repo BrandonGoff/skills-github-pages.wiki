@@ -12,7 +12,6 @@ Whenever you make a new repository you can enable the option to use it for a web
 
 ## 🎉**_GitHub Pages_**🎉
 
-### GitHub Projects:
 If you have already visited my other walkthroughs of the _Intro to GitHub_ and _Communicating using Markdown_ then first off thank you for continuing to explore my additions to the content in these tutorials! Here we are going to build off our knowledge in both the previous courses and find out how we can use what we learned to create a new website and expand a bit on the content in the base skills course.
 
 Before continuing, please visit the original GitHub Pages Skills repo by clicking on the "Github skills course" hyperlink in the recap above. 
