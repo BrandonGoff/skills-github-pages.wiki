@@ -19,5 +19,7 @@ Before continuing, please visit the original GitHub Pages Skills repo by clickin
 _**NOTE: Do NOT create a new repository from the template.**_
 Instead scroll down the page and click the "Start Course" button.
 
-Supported Jekyll themes: 
+Next let's walkthrough the skills course following the layout in the ```README```, this will let the embedded GitHub actions to progress us through the course and get us started with our own website. Once completed check out these supported Jekyll themes: 
 Open up [this list](https://pages.github.com/themes/) in another tab. 
+
+Now that we have an understanding of how to 
